@@ -1,6 +1,6 @@
-You could create a external config file who contain config value.
+You could create an external config file who contain config values.
 
-Default external file need to be named `config.yml` :
+External configuration file need to be named `config.yml` and need contains theses values :
 
 ```
 # Storage Type
