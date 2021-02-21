@@ -1,0 +1,18 @@
+You could create a external config file who contain config value.
+
+Default external file need to be named `config.yml` :
+
+```
+# Storage Type
+# Available values : NONE, MONGO
+storageType: "NONE"
+
+# Storage URL if storageType is not NONE (check documentation of the specified storage)
+# Example for mongo : storageUrl: "mongodb://localhost:27017/"
+storageUrl: ""
+
+# Used for multithreading
+# -1 = Use all threads from your computer - 1 (by default we remove 1 thread to not overload computer)
+# /!\ You can put the max value if your want but this will use all available resource /!\
+maxThreads: -1
+```
