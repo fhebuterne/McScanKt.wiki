@@ -1,3 +1,3 @@
 Welcome to the McScanKt wiki!
 
-- Configuration file
+- [Configuration file](https://github.com/fhebuterne/McScanKt/wiki/Configuration-file)
